@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA DE EVALUACION DE ESTUDIANTES</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark">
+
+    <div class="container">
+
+        <h1 class="text-white text-center">SISTEMA DE EVALUACION DE ESTUDIANTES</h1>
+
+        <h1 class="text-white text-center">TOTAL DE ESTUDIANTES: <p id="total_estudiantes">0</p></h1>
+        
+        <div class="grid p-5">
+            <div
+                class="row justify-content-center align-items-center g-2"
+            >
+                <div class="col-4">
+                    <div class="card bg-success text-center p-15 ">
+                        <h3>Aprobados</h3>
+                        <p id="aprobados" class="fs-1">0</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card bg-warning text-center p-15">
+                        <h3>Supletorio</h3>
+                        <p id="supletorio" class="fs-1">0</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card bg-danger text-center p-15">
+                        <h3>Reprobados</h3>
+                        <p id="reprobados" class="fs-1">0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-dark text-center text-white">
+            <h2>RESUMEN DEL CURSO</h2>
+            <p class="fs-1">PROMEDIO GENERAL: <strong id="promedio" class="fs-1">0</strong></p>
+            <p class="fs-1">ESTADO DEL CURSO: <span id="estado" class="fs-1"></span></p>
+        </div>
+     
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/evaluacion.js"></script>
+</body>
+
+</html>
